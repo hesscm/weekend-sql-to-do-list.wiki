@@ -1,6 +1,6 @@
 # My To-Do List
 
-The following checklist are the broad strokes of what I plan to complete. These are still manageable items while not 
+The following checklist contains the broad strokes of what I plan to complete. These are still manageable items while not very specific tasks such as "create a get route on the server."
 
 ## High-Level Checklist
 
