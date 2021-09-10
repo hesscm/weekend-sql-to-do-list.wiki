@@ -7,8 +7,7 @@ The following checklist are the very broad strokes of what I plan to complete. F
 ### Base Mode
 
 - [ ] create a database with some sample data(all data will be stored here)
-
--[ ] Create a boiler plate
+- [ ] Create a boiler plate
 
 -[ ] ensure flow of data from front-end to database
 
