@@ -6,10 +6,10 @@ The following checklist contains the broad strokes of what I plan to complete. T
 
 ### Base Mode
 
-- [ ] create a database with some sample data(all data will be stored here)
-- [ ] add database.sql file to the project
-- [ ] Create a boiler plate
-- [ ] ensure flow of data from front-end to database
+- [x] create a database with some sample data(all data will be stored here)
+- [x] add database.sql file to the project
+- [x] Create a boiler plate
+- [x] ensure flow of data from front-end to database
 - [ ] Have the data appear to the DOM in an unordered list(or table)
 - [ ] Have input fields and a submit button where the user can submit a task and have it stored on the server
 - [ ] create a 'Complete' button that changes the CSS of that task but does not remove it
