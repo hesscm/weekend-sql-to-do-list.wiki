@@ -6,7 +6,7 @@ The following checklist are the very broad strokes of what I plan to complete. F
 
 ### Base Mode
 
--[x] create a database with some sample data(all data will be stored here)
+- [x] create a database with some sample data(all data will be stored here)
 
 -[ ] Create a boiler plate
 
