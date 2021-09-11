@@ -12,11 +12,11 @@ The following checklist contains the broad strokes of what I plan to complete. T
 - [x] ensure flow of data from front-end to database
 - [x] Have the data appear to the DOM in an unordered list(or table)
 - [x] Have input fields and a submit button where the user can submit a task and have it stored on the server
-- [ ] create a 'Complete' button that changes the CSS of that task but does not remove it
-- [ ] 'Complete' tasks should have some type of check mark appear
-- [ ] 'Complete' tasks should look different
-- [ ] create a 'Delete' button that removes the task from the DOM and database
-- [ ] If we don't get to bootstrap, throw in some  more CSS
+- [x] create a 'Complete' button that changes the CSS of that task but does not remove it
+- [x] 'Complete' tasks should have some type of check mark appear
+- [x] 'Complete' tasks should look different
+- [x] create a 'Delete' button that removes the task from the DOM and database
+- [will get to bootstrap] If we don't get to bootstrap, throw in some  more CSS
 
 ### Stretch Goals
 
