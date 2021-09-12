@@ -24,15 +24,15 @@ The following checklist contains the broad strokes of what I plan to complete. T
 - [ ] EVERY BRANCH MERGES BACK INTO MASTER WITH --no-ff
 - [ ] dive deep into the bootstrap rabbit hole
 - [x] send an alert to the user to [confirm](https://sweetalert.js.org/guides/) if they want to delete a task 
-- [ ] give a sort option to the user(REVERSE first)
+- [x] give a sort option to the user(REVERSE first)
 - [ ] add timestamp to when each task is completed
 
 ### Personal Stretch Goals
 
-- [ ] Create different categories of tasks. groceries, work, etc.
+- [x] Create different categories of tasks. groceries, work, etc.
 - [ ] these lists are saved in separate tables in the database
 - [ ] these tasks should be able to be hidden in some way. minimized possibly
-- [ ] create a priority system
+- [x] create a priority system
 - [ ] create constraints for categories somewhere in the stack
 
 ## Database Ideas
