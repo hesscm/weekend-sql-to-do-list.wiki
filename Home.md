@@ -25,11 +25,11 @@ The following checklist contains the broad strokes of what I plan to complete. T
 - [ ] dive deep into the bootstrap rabbit hole
 - [x] send an alert to the user to [confirm](https://sweetalert.js.org/guides/) if they want to delete a task 
 - [x] give a sort option to the user(REVERSE first)
-- [ ] add timestamp to when each task is completed
+- [x] add timestamp to when each task is completed
 
 ### Personal Stretch Goals
 
-- [x] Create different categories of tasks. groceries, work, etc.
+- [ ] User can create different categories of tasks. groceries, work, etc.
 - [ ] these lists are saved in separate tables in the database
 - [ ] these tasks should be able to be hidden in some way. minimized possibly
 - [x] create a priority system
