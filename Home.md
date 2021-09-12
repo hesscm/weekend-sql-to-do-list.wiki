@@ -23,7 +23,7 @@ The following checklist contains the broad strokes of what I plan to complete. T
 - [ ] EVERY STRETCH GOAL HAS ITS OWN BRANCH
 - [ ] EVERY BRANCH MERGES BACK INTO MASTER WITH --no-ff
 - [ ] dive deep into the bootstrap rabbit hole
-- [ ] send an alert to the user to [confirm](https://sweetalert.js.org/guides/) if they want to delete a task 
+- [x] send an alert to the user to [confirm](https://sweetalert.js.org/guides/) if they want to delete a task 
 - [ ] give a sort option to the user(REVERSE first)
 - [ ] add timestamp to when each task is completed
 
